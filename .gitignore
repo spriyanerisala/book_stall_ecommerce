@@ -1,0 +1,9 @@
+server/.env
+client/.env
+admin/.env
+
+.env
+.env.local
+.env.development
+.env.production
+node_modules/
